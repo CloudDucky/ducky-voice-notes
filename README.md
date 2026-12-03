@@ -1,2 +1,2 @@
 # dVoiceNotes
-Analyze Voice Notes quickly
+Voice note analysis
